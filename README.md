@@ -10,6 +10,14 @@ I research renewable energy and hydrogen systems, and build the software to unde
 
 <br clear="right" />
 
+## Software development & technical support
+
+I build and troubleshoot software across the stack, from browser interfaces and REST APIs to numerical engines, desktop applications and automated validation.
+
+- **[Cal Time Billing](https://github.com/owaistoru/cal-time-billing)** — public full-stack application with a React frontend, Node.js backend, API routes, authentication and role-based authorization, database migrations, approval workflows, and a Windows installer. Includes installation and troubleshooting documentation.
+- **[Research and software portfolio](https://owaistoru.com/)** — project demonstrations, technical documentation and research software guides.
+- **Technical problem solving:** reproduce unexpected behaviour, isolate causes, validate fixes, document assumptions and communicate technical findings to collaborators and users.
+
 ## 🔬 What I work on
 
 - **Offshore green hydrogen.** Wind-powered electrolysis and hydrogen buffering linked to liquid-hydrogen (LH₂) shipping or pipeline export, studied as one coupled system.
